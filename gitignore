@@ -1,0 +1,17 @@
+# Folder gambar lokal — terlalu besar untuk GitHub
+output_bajo/images/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Virtual environment
+venv/
+.venv/
+env/
